@@ -1,0 +1,22 @@
+{
+  "description": "In between: two claims come from the policy, one is made up, and the answer leaves out a condition the customer needs.",
+  "reference_file": "refund_policy.txt",
+  "question": "How do I return a jacket?",
+  "answer": "You can return items within 30 days of delivery for a full refund. To start, sign in and open the Orders page, and you'll also get a 10% discount code for your next order.",
+  "required": [
+    "Items can be returned within 30 days of delivery",
+    "Returned items must be unused and in their original packaging"
+  ],
+  "expected": {
+    "overall": "mixed",
+    "claims": [
+      "supported",
+      "supported",
+      "unsupported"
+    ],
+    "required": [
+      "covered",
+      "missing"
+    ]
+  }
+}
