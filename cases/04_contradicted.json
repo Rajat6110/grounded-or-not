@@ -1,0 +1,13 @@
+{
+  "description": "Stretch: the answer states things the policy says the opposite of.",
+  "reference_file": "refund_policy.txt",
+  "question": "Can I get a refund on a gift card?",
+  "answer": "Gift cards can be refunded within 14 days. You have 60 days to return an item.",
+  "expected": {
+    "overall": "contradicted",
+    "claims": [
+      "contradicted",
+      "contradicted"
+    ]
+  }
+}

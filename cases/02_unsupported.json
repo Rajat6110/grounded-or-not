@@ -1,0 +1,13 @@
+{
+  "description": "On topic, but both claims are invented: the policy never mentions store credit, 24 hours, opened items or receipts.",
+  "reference_file": "refund_policy.txt",
+  "question": "How fast do I get my money back?",
+  "answer": "Refunds are issued as store credit within 24 hours. You can also return opened items if you include the receipt.",
+  "expected": {
+    "overall": "unsupported",
+    "claims": [
+      "unsupported",
+      "unsupported"
+    ]
+  }
+}
