@@ -4,14 +4,14 @@
 
 **Check whether an AI answer is actually backed by its source document — claim by claim.**
 
-[![Live demo](https://img.shields.io/badge/live%20demo-grounded--or--not.onrender.com-1c2b3a?style=for-the-badge&logo=render&logoColor=white)](https://grounded-or-not.onrender.com)
+[![Live demo](https://img.shields.io/badge/live%20demo-grounded--or--not--ztq7.onrender.com-1c2b3a?style=for-the-badge&logo=render&logoColor=white)](https://grounded-or-not-ztq7.onrender.com)
 
 ![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-3776AB?logo=python&logoColor=white)
 ![Dependencies: none](https://img.shields.io/badge/dependencies-none-1e6b47)
 ![No API calls](https://img.shields.io/badge/API%20calls-none-1e6b47)
 ![Tests: 21 passing](https://img.shields.io/badge/tests-21%20passing-1e6b47)
 
-<a href="https://grounded-or-not.onrender.com"><img src="docs/screenshot.png" alt="Grounded or not: an AI answer with each claim highlighted by verdict, and the reference sentence it contradicts highlighted in the source document" width="860"></a>
+<a href="https://grounded-or-not-ztq7.onrender.com"><img src="docs/screenshot.png" alt="Grounded or not: an AI answer with each claim highlighted by verdict, and the reference sentence it contradicts highlighted in the source document" width="860"></a>
 
 </div>
 
@@ -42,7 +42,7 @@ No model, no API key, no network: just word overlap, numbers and negation, so ev
 
 ## Try it
 
-**[grounded-or-not.onrender.com](https://grounded-or-not.onrender.com)**
+**[grounded-or-not-ztq7.onrender.com](https://grounded-or-not-ztq7.onrender.com)**
 
 Pick one of the five example questions, or paste your own document and answer. Click any highlighted claim to see the reference sentence it was judged against.
 
@@ -94,7 +94,7 @@ Overall: mixed (2 supported, 1 unsupported)
 The web app exposes the checker as JSON:
 
 ```bash
-curl -s https://grounded-or-not.onrender.com/api/check \
+curl -s https://grounded-or-not-ztq7.onrender.com/api/check \
   -H 'Content-Type: application/json' \
   -d '{"reference": "Gift cards are non-refundable.",
        "answer": "Gift cards can be refunded.",
